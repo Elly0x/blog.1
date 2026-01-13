@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Descubra Alagoas</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+    header {
+      background: rgba(0,0,0,0.5);
+      position: absolute;
+      top: 0;
+      width: 100%;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+    header h1 {
+      font-family: 'Montserrat', sans-serif;
+      margin: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('praia-alagoas.jpg') no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 3em;
+      font-family: 'Montserrat', sans-serif;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 3fr 1fr;
+      gap: 30px;
+    }
+    .post {
+      margin-bottom: 40px;
+    }
+    .post img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .post h2 {
+      color: #1ABC9C;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .sidebar {
+      background: #F5DEB3;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    .sidebar h3 {
+      color: #2ECC71;
+      font-family: 'Montserrat', sans-serif;
+    }
+    footer {
+      background: #2ECC71;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Descubra Alagoas</h1>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Turismo</a>
+      <a href="#">Cultura</a>
+      <a href="#">Gastronomia</a>
+      <a href="#">Literatura</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <p>O Paraíso das Águas</p>
+  </div>
+
+  <div class="container">
+    <div>
+      <div class="post">
+        <img src="praia.jpg" alt="Praia de Maragogi">
+        <h2>Top 5 praias imperdíveis em Alagoas</h2>
+        <p>Descubra as águas cristalinas e a beleza natural das praias mais famosas do estado.</p>
+      </div>
+      <div class="post">
+        <img src="livros.jpg" alt="Livros de Alagoas">
+        <h2>Literatura e escritórios em Alagoas</h2>
+        <p>Um mergulho nos livros e histórias que retratam a vida e cultura alagoana.</p>
+      </div>
+    </div>
+
+    <aside class="sidebar">
+      <h3>Categorias</h3>
+      <ul>
+        <li>Turismo</li>
+        <li>Cultura</li>
+        <li>Gastronomia</li>
+        <li>História</li>
+        <li>Literatura</li>
+      </ul>
+      <h3>Posts populares</h3>
+      <ul>
+        <li>Praias de Maragogi</li>
+        <li>Artesanato da renda filé</li>
+        <li>Receitas típicas</li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Descubra Alagoas | Desenvolvido por Janaylle</p>
+  </footer>
+</body>
+</html>
